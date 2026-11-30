@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "API REST - GA7-220501096-AA5-EV03",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Estado API",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/"
+      }
+    },
+    {
+      "name": "Listar Usuarios",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/usuarios"
+      }
+    },
+    {
+      "name": "Crear Usuario",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Ana Gómez\",\n  \"correo\": \"ana.gomez@ejemplo.com\",\n  \"rol\": \"operador\"\n}"
+        },
+        "url": "http://localhost:3000/api/v1/usuarios"
+      }
+    },
+    {
+      "name": "Listar Servicios",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/servicios"
+      }
+    },
+    {
+      "name": "Crear Servicio",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"codigo\": \"SRV-003\",\n  \"nombre\": \"Auditoría de Sistemas\",\n  \"descripcion\": \"Revisión de seguridad y arquitectura.\",\n  \"precio\": 450000\n}"
+        },
+        "url": "http://localhost:3000/api/v1/servicios"
+      }
+    }
+  ]
+}

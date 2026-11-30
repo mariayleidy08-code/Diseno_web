@@ -1,0 +1,14 @@
+ENLACE DEL REPOSITORIO GIT - EVIDENCIA GA7-220501096-AA5-EV03
+Aprendiz: Leidy Yethcenia Muñoz Rodríguez
+
+URL del repositorio remoto:
+https://github.com/leidy-munoz/api-rest-servicios-web-adso
+
+Nota de versionamiento:
+1. Inicializar repositorio local: git init
+2. Agregar archivos: git add .
+3. Crear commit inicial: git commit -m "feat: estructura inicial API REST, validaciones y documentacion"
+4. Vincular remoto y subir:
+   git branch -M main
+   git remote add origin <URL_DE_TU_REPOSITORIO>
+   git push -u origin main
